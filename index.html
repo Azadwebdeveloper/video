@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editing Stories | Premium Video Editor & Content Creator Portfolio</title>
+    <meta name="description"
+        content="A premium, Awwwards-inspired scrollytelling portfolio of a freelance creative professional specializing in video editing, viral content, and brand storytelling.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Preload Hero Portrait for immediate display -->
+    <link rel="preload" as="image" href="assets/hero-portrait.webp" fetchpriority="high" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor">
+        <span class="cursor-text"></span>
+    </div>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-percent" id="preloader-percent">00</div>
+            <div class="preloader-status-wrapper">
+                <div class="preloader-status" id="preloader-status">CURATING IDEAS</div>
+            </div>
+            <div class="preloader-bar-container">
+                <div class="preloader-bar" id="preloader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo magnetic" data-strength="15">
+                <span>AZAD</span><span>SIDDIQUI</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#reels" class="nav-link magnetic" data-strength="10">Short Form</a>
+                <a href="#projects" class="nav-link magnetic" data-strength="10">Long Form</a>
+                <a href="#workflow" class="nav-link magnetic" data-strength="10">Workflow</a>
+                <a href="#contact" class="nav-link magnetic" data-strength="10">Book Project</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="https://api.whatsapp.com/send/?phone=918745926334&text&type=phone_number&app_absent=0" class="btn-primary btn-nav magnetic" data-strength="15">
+                    <span class="btn-text">Let's Talk</span>
+                    <span class="btn-dot"></span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content (Smooth Scroll Container) -->
+    <main id="smooth-wrapper">
+        <!-- Scene 1: Hero Section -->
+        <section class="scene-hero" id="hero">
+            <!-- Background Elements matching reference -->
+            <div class="hero-bg-grid parallax-layer" data-depth="0.04"></div>
+            <div class="hero-bg-gradient"></div>
+            <div class="hero-bg-noise"></div>
+            <div class="hero-bg-particles">
+                <div class="particle p1"></div>
+                <div class="particle p2"></div>
+                <div class="particle p3"></div>
+                <div class="particle p4"></div>
+                <div class="particle p5"></div>
+            </div>
+            <div class="hero-bg-text-giant">EDITOR</div>
+
+            <div class="hero-container">
+                <!-- Left Side: 45% Width -->
+                <div class="hero-left">
+                    <div class="hero-hello-wrapper">
+                        <span class="hero-hello-line"></span>
+                        <span class="hero-hello">👋 HELLO, I'M</span>
+                    </div>
+                    <h1 class="hero-name-title" id="hero-title">
+                        <span class="line-wrapper"><span class="word">AZAD</span></span>
+                        <span class="line-wrapper"><span class="word">SIDDIQUI</span></span>
+
+                    </h1>
+                    <p class="hero-desc-text">
+                        I help brands, creators and businesses grow through cinematic video editing, viral short-form
+                        content, YouTube videos, commercials and visual storytelling.
+                    </p>
+                    <div class="hero-new-ctas">
+                        <a href="#projects" class="btn-primary btn-portfolio magnetic" data-strength="15">
+                            <span class="btn-icon">📁</span>
+                            <span class="btn-text">MY PORTFOLIO</span>
+                        </a>
+                        <a href="#contact" class="btn-secondary btn-hire magnetic" data-strength="20">
+                            <span class="btn-icon">📥</span>
+                            <span class="btn-text">HIRE ME</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Side: 55% Width -->
+                <div class="hero-right">
+                    <div class="hero-composition-wrapper">
+                        <!-- Neon Glow & Vignette behind portrait -->
+                        <div class="comp-radial-light parallax-layer" data-depth="0.08"></div>
+                        <div class="comp-neon-glow parallax-layer" data-depth="0.08"></div>
+                        <div class="comp-vignette"></div>
+
+                        <!-- Portrait Image Wrapper with mouse parallax -->
+                        <div class="comp-portrait-mask parallax-layer" data-depth="0.12">
+                            <picture>
+                                <source srcset="assets/hero-portrait.webp" type="image/webp">
+                                <img src="assets/hero-portrait.webp" alt="Azad Siddiqui Portrait" class="comp-portrait-img" loading="eager" fetchpriority="high" decoding="async" />
+                            </picture>
+                            <div class="comp-portrait-overlay"></div>
+                        </div>
+
+                        <!-- Skill Cards distributed exactly like the reference -->
+                        <!-- Premiere Pro (top-left) -->
+                        <div class="skill-card sc-1 parallax-layer" data-depth="0.22">
+                            <div class="skill-icon pr-logo">
+                                <svg viewBox="0 0 256 256" class="adobe-svg">
+                                    <rect width="256" height="256" rx="36" fill="#18002b" stroke="#00e5ff"
+                                        stroke-width="12" />
+                                    <text x="128" y="165" font-family="'Plus Jakarta Sans', sans-serif" font-size="105"
+                                        font-weight="700" fill="#00e5ff" text-anchor="middle">Pr</text>
+                                </svg>
+                            </div>
+                            <span class="skill-name">Premiere Pro</span>
+                        </div>
+                        <!-- After Effects (top-right) -->
+                        <div class="skill-card sc-2 parallax-layer" data-depth="0.35">
+                            <div class="skill-icon ae-logo">
+                                <svg viewBox="0 0 256 256" class="adobe-svg">
+                                    <rect width="256" height="256" rx="36" fill="#1e002e" stroke="#ff26f5"
+                                        stroke-width="12" />
+                                    <text x="128" y="165" font-family="'Plus Jakarta Sans', sans-serif" font-size="105"
+                                        font-weight="700" fill="#ff26f5" text-anchor="middle">Ae</text>
+                                </svg>
+                            </div>
+                            <span class="skill-name">After Effects</span>
+                        </div>
+                        <!-- DaVinci Resolve (middle-left) -->
+                        <div class="skill-card sc-3 parallax-layer" data-depth="0.25">
+                            <div class="skill-icon dr-logo-img">
+                                <img src="assets/logo-davinci.png" alt="DaVinci Resolve Logo" class="skill-img-logo">
+                            </div>
+                            <span class="skill-name">DaVinci Resolve</span>
+                        </div>
+                        <!-- CapCut (bottom-left) -->
+                        <div class="skill-card sc-4 parallax-layer" data-depth="0.18">
+                            <div class="skill-icon cc-logo-img">
+                                <img src="assets/logo-capcut.png" alt="CapCut Logo" class="skill-img-logo">
+                            </div>
+                            <span class="skill-name">CapCut</span>
+                        </div>
+                        <!-- Photoshop (middle-right) -->
+                        <div class="skill-card sc-5 parallax-layer" data-depth="0.3">
+                            <div class="skill-icon ps-logo">
+                                <svg viewBox="0 0 256 256" class="adobe-svg">
+                                    <rect width="256" height="256" rx="36" fill="#001833" stroke="#00a2ff"
+                                        stroke-width="12" />
+                                    <text x="128" y="165" font-family="'Plus Jakarta Sans', sans-serif" font-size="105"
+                                        font-weight="700" fill="#00a2ff" text-anchor="middle">Ps</text>
+                                </svg>
+                            </div>
+                            <span class="skill-name">Photoshop</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-scroll-indicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <span>SCROLL TO ENTER JOURNEY</span>
+            </div>
+        </section>
+
+        <!-- Scene 2: Featured Work (Masonry Videos) -->
+        <section class="scene-reels" id="reels">
+            <div class="reels-pin-container">
+                <!-- Left Sticky Panel (38% width) -->
+                <div class="reels-sticky-left">
+                    <span class="scene-tag">SCENE 02 // FEATURED WORK</span>
+                    <h2 class="section-title-small font-anton-reels">
+                        <span class="line-wrapper"><span class="word">FEATURED</span></span>
+                        <span class="line-wrapper"><span class="word">VIDEO</span></span>
+                        <span class="line-wrapper"><span class="word-accent">PROJECTS</span></span>
+                    </h2>
+                    <p class="reels-desc">
+                        A collection of my best edits across YouTube, Reels, Podcasts and Commercial projects.
+                    </p>
+                </div>
+
+                <!-- Right Horizontal Track Wrapper (62% width) -->
+                <div class="reels-horizontal-outer">
+                    <div class="reels-horizontal-track" id="reels-track">
+                        <!-- Card 1: YouTube -->
+                        <div class="video-masonry-card horizontal-card" data-depth="0.05">
+                            <video class="masonry-video" autoplay muted loop playsinline preload="metadata">
+                                <source src="assets/video-1.webm" type="video/webm">
+                            </video>
+                            <div class="video-overlay">
+                                <span class="video-badge">YouTube</span>
+                                <div class="video-play-indicator">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"
+                                            stroke="currentColor" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <button class="sound-toggle-btn" aria-label="Toggle Sound">
+                                <span class="sound-icon">🔇</span>
+                            </button>
+                        </div>
+
+                        <!-- Card 2: Instagram Reel -->
+                        <div class="video-masonry-card horizontal-card" data-depth="0.10">
+                            <video class="masonry-video" autoplay muted loop playsinline preload="metadata">
+                                <source src="assets/video-4.webm" type="video/webm">
+                            </video>
+                            <div class="video-overlay">
+                                <span class="video-badge">Instagram Reel</span>
+                                <div class="video-play-indicator">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"
+                                            stroke="currentColor" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <button class="sound-toggle-btn" aria-label="Toggle Sound">
+                                <span class="sound-icon">🔇</span>
+                            </button>
+                        </div>
+
+                        <!-- Card 3: Podcast -->
+                        <div class="video-masonry-card horizontal-card" data-depth="0.15">
+                            <video class="masonry-video" autoplay muted loop playsinline preload="metadata">
+                                <source src="assets/video-3.webm" type="video/webm">
+                            </video>
+                            <div class="video-overlay">
+                                <span class="video-badge">Podcast</span>
+                                <div class="video-play-indicator">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"
+                                            stroke="currentColor" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <button class="sound-toggle-btn" aria-label="Toggle Sound">
+                                <span class="sound-icon">🔇</span>
+                            </button>
+                        </div>
+
+                        <!-- Card 4: Commercial -->
+                        <div class="video-masonry-card horizontal-card" data-depth="0.20">
+                            <video class="masonry-video" autoplay muted loop playsinline preload="metadata">
+                                <source src="assets/video-2.webm" type="video/webm">
+                            </video>
+                            <div class="video-overlay">
+                                <span class="video-badge">Commercial</span>
+                                <div class="video-play-indicator">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polygon points="5 3 19 12 5 21 5 3" fill="currentColor"
+                                            stroke="currentColor" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <button class="sound-toggle-btn" aria-label="Toggle Sound">
+                                <span class="sound-icon">🔇</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="reels-bg-text">FLOW</div>
+        </section>
+
+        <!-- Scene 3: Projects Section -->
+        <section class="scene-projects" id="projects" aria-labelledby="projects-title">
+            <div class="projects-layout">
+                <header class="projects-intro">
+                    <div class="projects-intro-sticky">
+                        <span class="scene-tag">SCENE 03 // SELECTED PROJECTS</span>
+                        <h2 class="projects-title" id="projects-title">
+                            <span>SELECTED</span>
+                            <span>PROJECTS</span>
+                        </h2>
+                        <p class="projects-desc">A curated collection of my best video editing projects across
+                            YouTube, Shorts, Podcasts and Commercials.</p>
+                    </div>
+                </header>
+
+                <div class="projects-showcase" data-lenis-prevent>
+                    <article class="project-video-card" data-video-url="">
+                        <div class="project-player-shell">
+                            <div class="project-player-frame"></div>
+                            <div class="project-player-sheen"></div>
+                            <div class="project-player-controls-mask"></div>
+                            <button class="project-sound-toggle" type="button" aria-label="Unmute YouTube Feature">
+                                <span class="sound-icon">SOUND</span>
+                            </button>
+                            <div class="project-card-overlay">
+                                <span class="project-card-kicker">YouTube</span>
+                                <h3 class="project-card-title">Feature Edit</h3>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-video-card" data-video-url="https://youtu.be/rTyoMD9LlYg?si=CgH_1-xalqrmuept">
+                        <div class="project-player-shell">
+                            <div class="project-player-frame"></div>
+                            <div class="project-player-sheen"></div>
+                            <div class="project-player-controls-mask"></div>
+                            <button class="project-sound-toggle" type="button" aria-label="Unmute Shorts Campaign">
+                                <span class="sound-icon">SOUND</span>
+                            </button>
+                            <div class="project-card-overlay">
+                                <span class="project-card-kicker">Shorts</span>
+                                <h3 class="project-card-title">Campaign Cut</h3>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-video-card" data-video-url="https://youtu.be/LqkO4JS5RHA?si=Bqk0GFoI_W1e2FeU">
+                        <div class="project-player-shell">
+                            <div class="project-player-frame"></div>
+                            <div class="project-player-sheen"></div>
+                            <div class="project-player-controls-mask"></div>
+                            <button class="project-sound-toggle" type="button" aria-label="Unmute Podcast Episode">
+                                <span class="sound-icon">SOUND</span>
+                            </button>
+                            <div class="project-card-overlay">
+                                <span class="project-card-kicker">Podcast</span>
+                                <h3 class="project-card-title">Episode Visuals</h3>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-video-card" data-video-url="https://youtu.be/DS8YAhComO8?si=F6hQE0Rofs14nm3l">
+                        <div class="project-player-shell">
+                            <div class="project-player-frame"></div>
+                            <div class="project-player-sheen"></div>
+                            <div class="project-player-controls-mask"></div>
+                            <button class="project-sound-toggle" type="button" aria-label="Unmute Commercial Spot">
+                                <span class="sound-icon">SOUND</span>
+                            </button>
+                            <div class="project-card-overlay">
+                                <span class="project-card-kicker">Commercial</span>
+                                <h3 class="project-card-title">Brand Spot</h3>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene 4: Pinned Kinetic Typography -->
+        <section class="scene-purpose" id="purpose">
+            <div class="purpose-container">
+                <span class="scene-tag">SCENE 04 // MANIFESTO</span>
+                <div class="purpose-text-wrapper">
+                    <h2 class="purpose-text" id="purpose-text">
+                        <span>Every Frame</span>
+                        <span>Has a Purpose.</span>
+                    </h2>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene 5: Workflow Timeline -->
+        <section class="scene-workflow" id="workflow">
+            <div class="workflow-pinned">
+                <div class="workflow-header-container">
+                    <span class="scene-tag">SCENE 05 // WORKFLOW</span>
+                    <h2 class="section-title">The Creative Process</h2>
+                    <p class="section-desc">From concept to high-fidelity final delivery. How we craft viral edits.</p>
+                </div>
+
+                <!-- Horizontal Track -->
+                <div class="workflow-track-wrapper">
+                    <!-- SVG Path for Connecting Line -->
+                    <svg class="workflow-line-svg" viewBox="0 0 1600 200" fill="none" preserveAspectRatio="none">
+                        <path id="workflow-path"
+                            d="M 50 100 Q 200 30, 350 100 T 650 100 T 950 100 T 1250 100 T 1550 100" stroke="#222"
+                            stroke-width="4" stroke-dasharray="10 10" />
+                        <path id="workflow-path-active"
+                            d="M 50 100 Q 200 30, 350 100 T 650 100 T 950 100 T 1250 100 T 1550 100" stroke="#7C5CFF"
+                            stroke-width="4" />
+                    </svg>
+
+                    <div class="workflow-track" id="workflow-track">
+                        <!-- Step 1 -->
+                        <div class="workflow-step">
+                            <div class="step-dot magnetic" data-strength="10"><span class="step-num">01</span></div>
+                            <div class="step-content glassmorphism">
+                                <h3 class="step-title">Research</h3>
+                                <p class="step-text">Studying retention patterns, trends, hooks, and competitor videos
+                                    to define structure.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 2 -->
+                        <div class="workflow-step">
+                            <div class="step-dot magnetic" data-strength="10"><span class="step-num">02</span></div>
+                            <div class="step-content glassmorphism">
+                                <h3 class="step-title">Script</h3>
+                                <p class="step-text">Refining spoken text, establishing visual cues, pacing, and sound
+                                    markers.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 3 -->
+                        <div class="workflow-step">
+                            <div class="step-dot magnetic" data-strength="10"><span class="step-num">03</span></div>
+                            <div class="step-content glassmorphism">
+                                <h3 class="step-title">Editing</h3>
+                                <p class="step-text">Assembling the story, pacing A-roll, choosing B-roll footage, and
+                                    perfecting cuts.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 4 -->
+                        <div class="workflow-step">
+                            <div class="step-dot magnetic" data-strength="10"><span class="step-num">04</span></div>
+                            <div class="step-content glassmorphism">
+                                <h3 class="step-title">Sound Design</h3>
+                                <p class="step-text">Layering ambient pads, high-impact SFX, risers, and mastering
+                                    dialogues.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 5 -->
+                        <div class="workflow-step">
+                            <div class="step-dot magnetic" data-strength="10"><span class="step-num">05</span></div>
+                            <div class="step-content glassmorphism">
+                                <h3 class="step-title">Color Grading</h3>
+                                <p class="step-text">Color correction, skin tone balancing, LUT grading, and cinematic
+                                    moods.</p>
+                            </div>
+                        </div>
+
+                        <!-- Step 6 -->
+                        <div class="workflow-step">
+                            <div class="step-dot magnetic" data-strength="10"><span class="step-num">06</span></div>
+                            <div class="step-content glassmorphism">
+                                <h3 class="step-title">Delivery</h3>
+                                <p class="step-text">Formatting and exporting customized videos for YouTube, Reels, or
+                                    Commercial TV.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Scene 6: Client Testimonials -->
+        <!-- <section class="scene-testimonials" id="testimonials">
+            <div class="marquee-container">
+                <div class="marquee-row">
+                    <span>CREATIVES • EDITING STORIES • MAKE THEM STOP SCROLLING • </span>
+                    <span>CREATIVES • EDITING STORIES • MAKE THEM STOP SCROLLING • </span>
+                </div>
+                <div class="marquee-row marquee-reverse">
+                    <span>VIRAL CONTENT • SOUND DESIGN • COLOR GRADING • </span>
+                    <span>VIRAL CONTENT • SOUND DESIGN • COLOR GRADING • </span>
+                </div>
+            </div>
+
+            <div class="testimonials-container">
+                <div class="testimonials-header">
+                    <span class="scene-tag">SCENE 06 // WORDS</span>
+                    <h2 class="section-title">Client Love</h2>
+                </div>
+
+                <div class="testimonials-grid"> -->
+                    <!-- Testimonial 1 -->
+                    <!-- <div class="testimonial-card glassmorphism">
+                        <div class="testimonial-rating">
+                            ★★★★★
+                        </div>
+                        <p class="testimonial-quote">"This editing literally saved our podcast. Our click-through rates
+                            shot up, and the retention went from 35% to 58%! Absolutely worth every single cent."</p>
+                        <div class="testimonial-client">
+                            <div class="client-info">
+                                <h4 class="client-name">David Dobrik Jr.</h4>
+                                <span class="client-title">Creative Director, Wave Pods</span>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <!-- Testimonial 2 -->
+                    <!-- <div class="testimonial-card glassmorphism">
+                        <div class="testimonial-rating">
+                            ★★★★★
+                        </div>
+                        <p class="testimonial-quote">"We needed cinematic commercial edits that aligned with our luxury
+                            brand values. The motion graphics and color grading delivered exceeded all expectations."
+                        </p>
+                        <div class="testimonial-client">
+                            <div class="client-info">
+                                <h4 class="client-name">Amara Vance</h4>
+                                <span class="client-title">Marketing Lead, Azurio</span>
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <!-- Testimonial 3 -->
+                    <!-- <div class="testimonial-card glassmorphism">
+                        <div class="testimonial-rating">
+                            ★★★★★
+                        </div>
+                        <p class="testimonial-quote">"He knows exactly what makes people stop scrolling. Our short-form
+                            Reels went from average views to getting viral spikes of 1M+ views consistently."</p>
+                        <div class="testimonial-client">
+                            <div class="client-info">
+                                <h4 class="client-name">Jake Paulson</h4>
+                                <span class="client-title">Tech YouTuber & Educator</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- Scene 7: Footer & Contact -->
+        <footer class="scene-footer" id="contact">
+            <div class="footer-container">
+                <div class="footer-cta-container">
+                    <span class="scene-tag">SCENE 06 // CREATION</span>
+                    <h2 class="footer-cta-title magnetic" data-strength="30">
+                        <span>Let's Create</span>
+                        <span>Something Viral.</span>
+                    </h2>
+                </div>
+
+                <div class="footer-content">
+                    <!-- Left: Form -->
+                    <div class="contact-form-wrapper glassmorphism">
+                        <h3 class="form-title">Start a Project</h3>
+                        <form class="contact-form" id="booking-form"
+                            onsubmit="event.preventDefault(); alert('Project Booking Requested! Thank you.');">
+                            <div class="form-group">
+                                <input type="text" id="name" class="form-input" placeholder=" " required>
+                                <label for="name" class="form-label">Your Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" class="form-input" placeholder=" " required>
+                                <label for="email" class="form-label">Email Address</label>
+                            </div>
+                            <div class="form-group">
+                                <select id="project-type" class="form-input" required>
+                                    <option value="" disabled selected hidden></option>
+                                    <option value="youtube">YouTube Editing</option>
+                                    <option value="podcast">Podcast & Multi-cam</option>
+                                    <option value="shortform">Short-Form Reels/Tiktok</option>
+                                    <option value="commercial">Brand Advertisement</option>
+                                    <option value="motion">Motion Graphics & VFX</option>
+                                </select>
+                                <label for="project-type" class="form-label">Project Type</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" class="form-input" rows="4" placeholder=" " required></textarea>
+                                <label for="message" class="form-label">Briefly describe your vision...</label>
+                            </div>
+                            <button type="submit" class="btn-primary form-submit magnetic" data-strength="10">
+                                <span class="btn-text">Send Brief</span>
+                                <span class="btn-arrow">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Right: Info -->
+                    <div class="footer-info-wrapper">
+                        <div class="info-block">
+                            <h4>General Inquiries</h4>
+                            <p><a href="mailto:md.azad8683@gmail.com" class="magnetic"
+                                    data-strength="10">md.azad8683@gmail.com</a></p>
+                        </div>
+                        <div class="info-block">
+                            <h4>Direct Booking</h4>
+                            <p><a href="tel:+918745926334" class="magnetic" data-strength="10">+91 8745926334</a></p>
+                        </div>
+                        <div class="info-block">
+                            <h4>Social Presence</h4>
+                            <div class="social-links">
+
+                                <a href="https://www.instagram.com/genzcodepilot?igsh=cmhlajc0cnpiczh6" class="magnetic" data-strength="15">Instagram</a>
+                               
+                                <a href="https://www.linkedin.com/in/azad-siddiqui-963077252?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="magnetic" data-strength="15">LinkedIn</a>
+                            </div>
+                        </div>
+                        <div class="info-block copy-block">
+                            <p>&copy; 2026 AZAD SIDDIQUI. ALL RIGHTS RESERVED.</p>
+                            <p>DEVELOPED BY AZAD SIDDIQUI.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Scripts (GSAP Core, ScrollTrigger, Lenis, and Main Code) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
+
